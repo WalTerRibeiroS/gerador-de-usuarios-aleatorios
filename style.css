@@ -1,0 +1,54 @@
+@font-face{
+    src:url(../Fontes_copia/Roboto-VariableFont_wdth,wght.ttf);
+    font-family:roboto;
+}
+body{
+    background-color: hsl(0, 0%, 85%);
+    font-family:roboto;
+}
+h1{
+    color: hsl(108, 44%, 51%);
+    font-weight: bold;
+    font-size: 3em
+}  
+form{
+    background-color: white;
+    text-align: center;
+    max-width: 450px;
+    margin: auto;
+    border-radius: 15px;
+    padding: 20px 35px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.733)  
+}
+label{
+    font-weight: bold;
+    font-size: 1.5em;
+}
+p{
+    font-size: 1.3em;
+    padding-bottom: 20px;
+}
+#QtdDeUserRandom{
+   margin-top:30px;
+   border:2px solid black;
+   max-width: 38%;
+   text-align: center;
+   font-size: 1.7em;
+   border-radius: 5px;
+   padding: 10px 0px;
+}
+button{
+    border-radius:5px;
+    background-color: hsl(212, 86%, 67%);
+    color: white;
+    max-width: 40%;
+    padding-top:0px;
+    padding-bottom:3px;
+    font-size: 1.06em;
+}
+button:hover{
+    background-color:hsl(212, 79%, 71%);
+}
+button:active{
+    background-color:hsl(212, 82%, 79%);
+}

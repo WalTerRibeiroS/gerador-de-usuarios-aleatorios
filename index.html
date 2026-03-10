@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+    <form>
+        <h1>Gerador de Usuario Aleatorio</h1>
+
+        <label>Nome do usuario</label>
+        <p id="nomeDoUsuario"></p>
+
+        <label>Idade do usuario</label>
+        <p id="idadeDoUsuario"></p>
+
+        <label>Pais de origem</label>
+        <p id="paisDeOrigem"></p>
+
+        <label>Username</label>
+        <p id="usernameAleatorio"></p>
+
+        <label>Faixa etaria</label>
+        <p id="faixaEtaria"></p><br><br>
+
+        <labe>Selecione quantos usuarios randomicos vao ser gerados</labe><br>
+
+        <input type="number" min="1" step="1" id="QtdDeUserRandom">
+
+        <button type="button" id="botao" onclick="gerarUsuario()">Gerar usuario aleatorio</button>
+        
+    </form>
+    <script src="index.js"></script>
+</body>
+</html>
